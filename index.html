@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arcano personal: una forma sencilla de explorar tu energía base</title>
+  <meta name="description" content="Guía práctica para entender el arcano personal, cómo se calcula y por qué puede ayudarte a explorar tu energía base desde el simbolismo del tarot.">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f1eb;
+      color: #2f2a26;
+      line-height: 1.7;
+    }
+    .hero {
+      background: linear-gradient(135deg, #2e2a39 0%, #5e4b73 55%, #a18dbf 100%);
+      color: #fff;
+      padding: 72px 20px 60px;
+    }
+    .container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+      background: rgba(255,255,255,0.14);
+      padding: 8px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 44px;
+      line-height: 1.15;
+      margin: 0 0 16px;
+      max-width: 820px;
+    }
+    .hero p {
+      font-size: 19px;
+      max-width: 760px;
+      margin: 0;
+      color: rgba(255,255,255,0.92);
+    }
+    .main {
+      padding: 48px 20px 70px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.45fr 0.75fr;
+      gap: 34px;
+      align-items: start;
+    }
+    .card {
+      background: #fffdf9;
+      border: 1px solid #e8ddd0;
+      border-radius: 20px;
+      padding: 34px;
+      box-shadow: 0 10px 30px rgba(57, 40, 27, 0.06);
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 30px;
+      line-height: 1.25;
+      margin: 0 0 18px;
+      color: #342b3d;
+    }
+    h3 {
+      font-size: 22px;
+      line-height: 1.35;
+      margin: 28px 0 12px;
+      color: #4d3d61;
+    }
+    p {
+      margin: 0 0 18px;
+      font-size: 18px;
+    }
+    ul {
+      margin: 0 0 18px 20px;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 10px;
+      font-size: 17px;
+    }
+    a {
+      color: #6a4bb3;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(106, 75, 179, 0.35);
+    }
+    .note {
+      background: #f4eefc;
+      border-left: 4px solid #8c74c9;
+      padding: 20px 22px;
+      border-radius: 12px;
+      margin: 26px 0;
+    }
+    .steps {
+      counter-reset: step;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .steps li {
+      position: relative;
+      padding-left: 58px;
+      margin-bottom: 20px;
+    }
+    .steps li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 2px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #6a4bb3;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+    }
+    .sidebar-box {
+      background: #fff;
+      border: 1px solid #e8ddd0;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(57, 40, 27, 0.05);
+      margin-bottom: 20px;
+    }
+    .sidebar-box h4 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: #342b3d;
+    }
+    .small {
+      font-size: 15px;
+      color: #5a5450;
+      line-height: 1.6;
+    }
+    .cta {
+      background: linear-gradient(135deg, #3a3048 0%, #6a4bb3 100%);
+      color: #fff;
+      text-align: center;
+      padding: 32px 26px;
+      border-radius: 20px;
+      margin-top: 14px;
+    }
+    .cta h3 {
+      color: #fff;
+      margin-top: 0;
+      font-size: 26px;
+    }
+    .cta p {
+      color: rgba(255,255,255,0.92);
+      font-size: 17px;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 14px 24px;
+      background: #f1e7ff;
+      color: #4a3678;
+      font-weight: bold;
+      border-radius: 999px;
+      border-bottom: none;
+    }
+    footer {
+      padding: 0 20px 60px;
+    }
+    .footer-card {
+      max-width: 980px;
+      margin: 0 auto;
+      background: #fffdf9;
+      border: 1px solid #e8ddd0;
+      border-radius: 18px;
+      padding: 22px 26px;
+      color: #5e5550;
+      font-size: 14px;
+    }
+    @media (max-width: 860px) {
+      h1 { font-size: 34px; }
+      .grid { grid-template-columns: 1fr; }
+      .card, .sidebar-box { padding: 24px; }
+      p { font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">GitHub Pages · Guía práctica</div>
+      <h1>Arcano personal: una forma sencilla de explorar tu energía base</h1>
+      <p>
+        A veces una sola carta no define toda una vida, pero sí puede actuar como una clave simbólica útil para comprender mejor ciertos patrones, talentos y aprendizajes.
+      </p>
+    </div>
+  </section>
+
+  <main class="main">
+    <div class="container grid">
+
+      <div>
+        <article class="card">
+          <h2>Una manera clara de acercarte al simbolismo del tarot</h2>
+
+          <p>
+            El arcano personal es una de las puertas de entrada más interesantes para quienes sienten curiosidad por el tarot desde una mirada más reflexiva. No hace falta ser experto ni conocer todas las cartas para empezar. De hecho, gran parte de su atractivo está en que conecta algo tan cotidiano como la fecha de nacimiento con el universo simbólico de los arcanos mayores.
+          </p>
+
+          <p>
+            Muchas personas llegan a este tema buscando una respuesta muy concreta: <a href="https://tarotvidentes.com/blog/calculadora-arcano-personal/"><strong>cuál es mi arcano personal</strong></a>. Pero en realidad, la pregunta importante no es solo cuál es el número o la carta resultante, sino qué puede revelar ese símbolo sobre la forma en que una persona atraviesa sus procesos, repite ciertos patrones o desarrolla determinadas cualidades.
+          </p>
+
+          <p>
+            Lejos de funcionar como una etiqueta rígida, el arcano personal se entiende mejor como una referencia. Una imagen central que puede ayudarte a leer tu energía base con un poco más de perspectiva.
+          </p>
+
+          <div class="note">
+            <p>
+              El valor de esta herramienta no está en encasillarte, sino en darte un lenguaje simbólico para observar tu momento vital con más profundidad.
+            </p>
+          </div>
+
+          <h3>Qué es exactamente el arcano personal</h3>
+
+          <p>
+            El arcano personal suele calcularse a partir de la suma de los números de la fecha de nacimiento hasta obtener un valor asociado a uno de los arcanos mayores. Esa carta se interpreta como una energía central o un eje simbólico que acompaña el recorrido vital de la persona.
+          </p>
+
+          <p>
+            No significa que toda tu personalidad quede reducida a una sola carta ni que tu destino esté cerrado. Significa, más bien, que hay ciertos temas, aprendizajes o formas de vivir la experiencia que pueden repetirse con más fuerza en tu historia.
+          </p>
+
+          <h3>Por qué interesa tanto este concepto</h3>
+
+          <p>
+            Porque combina sencillez y profundidad. El cálculo es fácil, pero la interpretación abre preguntas interesantes. ¿Qué cualidad te define de fondo? ¿Qué tipo de lección aparece una y otra vez en tu vida? ¿Qué energía parece acompañarte cuando estás en equilibrio y qué sombra se activa cuando pierdes centro?
+          </p>
+
+          <p>
+            Todo eso hace que el arcano personal no sea solo una curiosidad, sino también una herramienta útil para el autoconocimiento.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Cómo se calcula de forma sencilla</h2>
+
+          <p>
+            La lógica es simple: sumas todos los números de tu fecha de nacimiento y reduces el resultado hasta llegar a un número asociado a un arcano mayor.
+          </p>
+
+          <ol class="steps">
+            <li>
+              Escribe tu fecha completa de nacimiento.
+            </li>
+            <li>
+              Suma cada cifra individual.
+            </li>
+            <li>
+              Si el resultado es alto, vuelve a reducirlo.
+            </li>
+            <li>
+              Relaciona el número final con el arcano correspondiente.
+            </li>
+          </ol>
+
+          <p>
+            Por ejemplo, si alguien nació el 14/09/1987, la suma sería:
+          </p>
+
+          <p><strong>1 + 4 + 0 + 9 + 1 + 9 + 8 + 7 = 39</strong></p>
+          <p><strong>3 + 9 = 12</strong></p>
+
+          <p>
+            En ese caso, el arcano personal sería el 12, vinculado a El Colgado.
+          </p>
+
+          <p>
+            Para quien quiera evitar errores y obtener el resultado de forma rápida, una opción práctica es usar esta <a href="https://tarotvidentes.com/blog/calculadora-arcano-personal/"><strong>calculadora de arcano</strong></a>, pensada justo para facilitar ese primer paso y centrar la atención en lo importante: la lectura del símbolo.
+          </p>
+
+          <h3>Lo importante no es solo el número</h3>
+
+          <p>
+            Obtener el arcano es el inicio, no el final. Lo verdaderamente útil viene después: observar qué representa esa carta, qué temas moviliza y cómo encaja con la etapa actual que estás atravesando.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Qué puede decir sobre tu energía base</h2>
+
+          <p>
+            La idea de energía base no se refiere a una personalidad fija, sino a una tendencia profunda. Algo así como un clima interno que marca el estilo con el que sueles vivir tus procesos.
+          </p>
+
+          <p>
+            Algunas personas conectan con cartas que hablan de estructura, liderazgo y responsabilidad. Otras con arcanos más ligados a la intuición, la sensibilidad, la transformación o la búsqueda de sentido. Cada uno señala un eje distinto.
+          </p>
+
+          <ul>
+            <li><strong>El Mago</strong> puede hablar de iniciativa, capacidad de empezar y creatividad activa.</li>
+            <li><strong>La Sacerdotisa</strong> se asocia a intuición, observación y profundidad silenciosa.</li>
+            <li><strong>El Emperador</strong> remite a orden, firmeza, estructura y construcción.</li>
+            <li><strong>La Fuerza</strong> conecta con autocontrol, templanza y fortaleza serena.</li>
+            <li><strong>La Luna</strong> sugiere sensibilidad, simbolismo, percepción sutil y mundo interno intenso.</li>
+            <li><strong>El Sol</strong> suele expresar claridad, vitalidad, autenticidad y expansión.</li>
+          </ul>
+
+          <p>
+            El valor del arcano personal está en que puede ofrecerte una pista bastante clara sobre qué aprendizaje o qué cualidad parece organizar gran parte de tu recorrido.
+          </p>
+
+          <h3>No es una etiqueta, es una orientación</h3>
+
+          <p>
+            Este punto conviene recordarlo siempre. El arcano personal no te encierra. No dice “eres esto y nada más”. Más bien te ofrece una brújula simbólica para observar qué energía se repite, qué desafío pide integración y qué parte de tu potencial todavía puede desplegarse mejor.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Cómo usar esta información de manera práctica</h2>
+
+          <p>
+            Lo más útil es llevar el símbolo a la experiencia real. En lugar de quedarte con una definición general, puedes preguntarte:
+          </p>
+
+          <ul>
+            <li>¿Qué rasgo de esta carta aparece con fuerza en mi vida?</li>
+            <li>¿Qué parte luminosa reconozco fácilmente en mí?</li>
+            <li>¿Qué sombra o dificultad se repite de forma parecida a este arcano?</li>
+            <li>¿Qué me está enseñando esta energía en este momento?</li>
+            <li>¿Cómo cambia mi manera de mirarme cuando entiendo mejor este símbolo?</li>
+          </ul>
+
+          <p>
+            A veces basta con eso para que la carta deje de ser una curiosidad y se convierta en una herramienta real de lectura personal.
+          </p>
+
+          <p>
+            Si todavía no sabes por dónde empezar, puedes usar primero una referencia sencilla para ver <a href="https://tarotvidentes.com/blog/calculadora-arcano-personal/"><strong>cuál es mi arcano personal</strong></a> y después dedicar unos minutos a leer su significado con calma, sin prisa y sin necesidad de convertirlo en una verdad cerrada.
+          </p>
+
+          <h3>Una forma amable de empezar a conocerte mejor</h3>
+
+          <p>
+            En un contexto lleno de ruido, estímulos y respuestas rápidas, el arcano personal tiene algo valioso: invita a detenerse. A observar. A conectar con una imagen simbólica que puede ayudarte a comprender mejor tus procesos.
+          </p>
+
+          <p>
+            No hace falta creer ciegamente en nada para encontrar utilidad aquí. Basta con acercarse con curiosidad, apertura y ganas de mirar hacia dentro con un poco más de claridad.
+          </p>
+        </article>
+
+        <section class="cta">
+          <h3>Empieza por tu carta base</h3>
+          <p>
+            Si quieres saber de forma rápida qué arcano se relaciona con tu fecha de nacimiento, puedes usar esta herramienta y comenzar desde ahí tu exploración simbólica.
+          </p>
+          <a class="button" href="https://tarotvidentes.com/blog/calculadora-arcano-personal/">Ver calculadora de arcano personal</a>
+        </section>
+      </div>
+
+      <aside>
+        <div class="sidebar-box">
+          <h4>Idea clave</h4>
+          <p class="small">
+            El arcano personal no define toda tu vida, pero sí puede mostrar una energía central que se repite en tu forma de vivir, decidir y aprender.
+          </p>
+        </div>
+
+        <div class="sidebar-box">
+          <h4>Para qué sirve</h4>
+          <p class="small">
+            Puede ayudarte a reconocer patrones, talentos, sombras y temas recurrentes desde una lectura simbólica sencilla y accesible.
+          </p>
+        </div>
+
+        <div class="sidebar-box">
+          <h4>Uso recomendado</h4>
+          <p class="small">
+            Primero obtén tu arcano, después interpreta su significado con calma. El verdadero valor está en la reflexión, no solo en el cálculo.
+          </p>
+        </div>
+
+        <div class="sidebar-box">
+          <h4>Enlace principal</h4>
+          <p class="small">
+            Consulta aquí la <a href="https://tarotvidentes.com/blog/calculadora-arcano-personal/">calculadora de arcano</a> y usa el resultado como punto de partida para tu lectura personal.
+          </p>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-card">
+      Contenido orientado a una lectura introductoria, práctica y simbólica del arcano personal, pensado para microsite HTML limpio tipo guía.
+    </div>
+  </footer>
+
+</body>
+</html>
